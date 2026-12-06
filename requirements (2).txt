@@ -1,0 +1,17 @@
+# Install the recorded CUDA PyTorch build separately.
+transformers==5.15.0
+datasets==4.0.0
+accelerate==1.14.0
+seqeval==1.2.2
+numpy==2.1.3
+pandas==2.2.3
+huggingface-hub==1.27.0
+tokenizers==0.22.2
+safetensors==0.8.0
+pyarrow==26.0.0
+fsspec==2025.3.0
+scipy==1.16.3
+scikit-learn==1.6.1
+packaging==26.3
+joblib==1.5.3
+threadpoolctl==3.6.0

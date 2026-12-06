@@ -1,0 +1,11 @@
+# Core CPU stages in a Python 3.12 environment.
+datasets==4.0.0
+fsspec==2025.3.0
+huggingface-hub==0.36.2
+matplotlib==3.10.0
+numpy==2.0.2
+pandas==2.2.2
+pyarrow==26.0.0
+scikit-learn==1.6.1
+scipy==1.16.3
+seqeval==1.2.2

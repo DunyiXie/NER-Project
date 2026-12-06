@@ -1,0 +1,14 @@
+{
+  "version": "ner-final-delivery-v1",
+  "confirmed_date": "2026-11-19",
+  "protocol_sha256": "f70ce61993c32c158900623a495c61efd0a70c95fadbdc2cfb572cf9d01cec01",
+  "final_test": [
+    {"model": "Memory baseline", "system": "memory_8bcaedf7c4f6ada7d1b3", "action": "reuse accepted test prediction pair"},
+    {"model": "CRF/F4", "system": "member_b_04d26739cf_crf_f4", "action": "infer once from frozen pipeline"},
+    {"model": "BERT seed 42", "system": "bert_search_46a420fb_lr_5e-05_seed42", "action": "infer once from frozen checkpoint"}
+  ],
+  "paired_test_comparison": "BERT seed 42 minus CRF/F4",
+  "step8": "Development-only CRF/F4 and BERT seed 42 per-type P/R/F1 and illustrative errors; retain all available runs in the development summary.",
+  "step9": "Raw-sentence extractor and character-offset demo using the selected BERT seed 42 checkpoint.",
+  "rationale": "The confirmed test roster covers the baseline, the selected deployable classical model and the readily restorable fine-tuned Transformer, using two new inference runs. Other existing model results remain development comparisons. The frozen v1 contract remains the common evaluation and prediction format."
+}
